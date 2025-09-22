@@ -1,1 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Django stuff
+*.log
+*.pot
+*.pyc
+db.sqlite3
+db.sqlite3-journal
+
+# If you use Django migrations cache
+*.pyc
+
+# Environment variables
 .env
+
+# Media/static (only if generated, not if you keep user-uploaded media in repo)
+staticfiles/
+media/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# OS-specific
+.DS_Store
+Thumbs.db
